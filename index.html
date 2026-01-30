@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mondo Gatto APS - Milano</title>
+    <title>Mondo Gatto APS - Milano | Salvataggio Cani e Gatti</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
@@ -15,7 +15,24 @@
         h1, h2, h3 {
             font-family: 'Playfair Display', serif;
         }
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #10b981;
+            border-radius: 5px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #059669;
+        }
     </style>
+    <!-- Previene il crash se process.env non è definito globalmente -->
+    <script>
+      window.process = window.process || { env: {} };
+    </script>
 <script type="importmap">
 {
   "imports": {
